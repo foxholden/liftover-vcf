@@ -1,4 +1,4 @@
-# Nucmer VCF Liftover
+# VCF Liftover
 
 Lift over VCF coordinates from scaffold-level assemblies to chromosome-level reference assemblies using nucmer alignments.
 
